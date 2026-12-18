@@ -38,8 +38,8 @@ Get started with Aster AI BOT in just a few minutes!
 Clone the project from GitHub:
 
 ```bash
-git clone https://github.com/DalleDai/Aster-AI-BOT-CDY.git
-````
+git clone https://github.com/DalleDaiHQ/Aster-AI-BOT-CDY.git
+```
 
 Navigate into the project folder:
 
@@ -120,7 +120,7 @@ git pull origin main
 
 **Happy Farming!** 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
@@ -143,8 +143,8 @@ git pull origin main
 
 ### 💬 Need Help?
 
-* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/Aster-AI-BOT-CDY/issues)
-* 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
+* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/Aster-AI-BOT-CDY/issues)
+* 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
 * 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ---
